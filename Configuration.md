@@ -20,6 +20,7 @@ tool_poisoning_engine | Detects malicious manipulation and poisoning based on To
 
 
 <p>Each engine can be toggled On/Off as needed.</p>
+<p><strong>You must restart MCP-Dandan after changing engine settings for the changes to take effect.</strong></p>
 
 <h2>2. LLM API Key Settings</h2>
 <p>Some detection engines (e.g., Tool Poisoning Engine) utilize external LLMs for precise analysis. MCP-Dandan supports the registration of a <strong>Mistral API Key</strong>.</p>
