@@ -13,7 +13,7 @@ Security monitoring framework for MCP (Model Context Protocol) communications.
 - **[Installation](Installation)** - How to install MCP-Dandan
 - **[Getting Started](Getting-Started)** - How to use MCP-Dandan (⚠️ Launch order important!)
 - **[Configuration](Configuration)** - Environment settings and engine configuration
-
+- **[Development Environment Setup](Development-Environment-Setup)** - Environment settings and engine configuration for develoments
 ---
 
 ## 🔗 Links
