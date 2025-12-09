@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1>⚙️ Configuration</h1>
+<!--StartFragment-->
 <p>MCP-Dandan offers various configuration options, allowing users to customize the level of MCP communication monitoring and detection.</p>
 <p>The following items cover only the settings that users can configure directly via the <strong>UI</strong> .</p>
 
